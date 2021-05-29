@@ -10,7 +10,9 @@ if email is in the users data base  ->
 grab current address or type in address
 
 select radius, pet-type, if an emergency ->
+
 **List of results**
+
  Browse through list of places
 
 ### Where will the content come from?
