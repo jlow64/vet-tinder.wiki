@@ -6,6 +6,5 @@
 * Add vet practice to favorites
 * Add integrated bookings
 * Profile to select animal behaviour 
-* Add combobox with specific animal types
 * Instagram, Website Links
-* Emergency section
+
