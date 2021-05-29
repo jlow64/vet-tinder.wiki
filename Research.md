@@ -21,9 +21,12 @@ select radius, pet-type, if an emergency ->
  Browse through list of places
 
 ### Where will the content come from?
-The content is given to us in a JSON file which we will process to provide the user with the practices within their vicinity.  We are also given existing users, which we use to verify the email at the login page. 
-Currently we are deciding that the content comes from ezyVet who has given us an example of what the API servicing the app would give us. 
-What about the look & feel? 
+Vet Practices are given in a JSON File, which we will process at the backend to filter it according to distance and return it to front-end. 
+Users: we use the user database to verify email at login. 
+
+
+### What about the look & feel? 
+We want to mimic the colour palette of EzyVet. Clear, simple design that avoids overcrowding of information and provides an intuitive workflow to the user. 
 
 ### Which features and functions do you want to include in your app? 
 See our MVP list of requirements and list of Nice-to-haves.
