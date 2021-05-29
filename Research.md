@@ -1,3 +1,6 @@
+### Trello board [link](https://trello.com/invite/b/COZAXtvy/5445c8319b77f1936118a09d69ec0a5f/ezyvet-tinder-kanban)
+
+
 ### What is your goal? 
 Our goal is to create a tinder based vet app that finds veterinary clinics in local areas based on the user's location
 ### Who is going to use my app? 
