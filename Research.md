@@ -3,8 +3,10 @@
 
 ### What is your goal? 
 Our goal is to create a tinder based vet app that finds veterinary clinics in local areas based on the user's location
+
 ### Who is going to use my app? 
 Generally our users will be pet owners who want to the nearest clinics that can treat their pet.  People might want to fill in their profile; filter the clinics by pet/needs.
+
 ### What is the user journey and experience? 
 **Login**
 
@@ -22,6 +24,7 @@ select radius, pet-type, if an emergency ->
 
 ### Where will the content come from?
 Vet Practices are given in a JSON File, which we will process at the backend to filter it according to distance and return it to front-end. 
+
 Users: we use the user database to verify email at login. 
 
 
