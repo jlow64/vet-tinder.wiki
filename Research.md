@@ -3,14 +3,14 @@ Our goal is to create a tinder based vet app that finds veterinary clinics in lo
 ### Who is going to use my app? 
 Generally our users will be pet owners who want to the nearest clinics that can treat their pet.  People might want to fill in their profile; filter the clinics by pet/needs.
 ### What is the user journey and experience? 
-Login 
+**Login **
 
 if email is in the users data base  -> 
-
+**Filters**
 grab current address or type in address
 
 select radius, pet-type, if an emergency ->
-
+**List of results**
  Browse through list of places
 
 ### Where will the content come from?
